@@ -63,4 +63,4 @@ This project demonstrates the use of Power BI for analyzing retail sales data an
 ## 👩‍💻 Author
 **Swetha Ramesh**
 
-GitHub: Add your GitHub profile link here.
+
